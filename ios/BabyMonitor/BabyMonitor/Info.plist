@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>audio</string>
+	</array>
+	<key>NSCameraUsageDescription</key>
+	<string>The baby device uses the camera to send a live view of your baby to the paired parent device, and the parent device uses it to scan the pairing code. Video is never recorded or stored.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>The baby device uses the microphone to send live sound to the paired parent device, and the parent device uses it to talk back into the room. Audio is never recorded or stored.</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+</dict>
+</plist>

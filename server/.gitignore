@@ -1,0 +1,4 @@
+node_modules/
+.env
+# SQLite plus its WAL sidecars — local pairing records are nobody's business.
+data/
